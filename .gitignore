@@ -1,0 +1,54 @@
+# Binaries for programs and plugins
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go build and test artifacts
+*.test
+*.prof
+coverage.out
+
+# Go workspace
+bin/
+pkg/
+
+# Dependencies
+vendor/
+
+# Build artifacts
+build/
+dist/
+
+# Log files
+*.log
+
+# Environment specific files
+.env
+.config
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Icon?
+.directory
+*.nib
+
+# Go module
+go.sum
+!go.mod
+
+# Temporary files
+tmp/
+temp/
+
+# Game server files
+mcserver/
+terrariaserver/
